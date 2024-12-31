@@ -1,7 +1,7 @@
 # LEY DE FIRMA ELECTRONICA DEL ESTADO DE ZACATECAS
 
-LEY DE FIRMA ELECTRONICA DEL ESTADO DE ZACATECAS · 3 versions, from 2013-12-26 (latest in force: 2024-12-31) · <https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=s/CzcvihmRJEuQuEfeI8m05Q5nieWwA5xmUMF0pg14TGh6/Dk4TS/pbYrCfqXaO7>
+**The text from 2024-12-31 on is missing.** The file the source gave for this version holds another law, so it was removed. The right text is not held yet; this does not mean the act is not in force.
 
-| Provision | File | Changes | Last changed |
-| --- | --- | ---: | --- |
-| Encabezado | [encabezado.md](encabezado.md) | 2 | 2024-12-31 |
+Versions up to 2024-12-30 are in the history: `python tools/on.py 2024-12-30 ley/2013/ley-de-firma-electronica`.
+
+Official source: <https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=s/CzcvihmRJEuQuEfeI8m05Q5nieWwA5xmUMF0pg14TGh6/Dk4TS/pbYrCfqXaO7>
